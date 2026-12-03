@@ -1,0 +1,4 @@
+interface:
+  display_name: App Store Screenshots
+  short_description: Turn app UI captures into store-ready images
+  default_prompt: Create a conversion-focused set of app-store screenshots from my UI captures, with finished PNG exports and an editable brief.

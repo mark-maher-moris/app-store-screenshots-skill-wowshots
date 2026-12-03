@@ -1,0 +1,41 @@
+{
+  "app_name": "FocusFlow",
+  "platform": "ios",
+  "preset": "iphone_dynamic_island_medium",
+  "generation_mode": "local_compositor",
+  "campaign": {
+    "audience": "busy professionals who want a calmer plan",
+    "opening_hook": false,
+    "closing_cta": false,
+    "style": "clean, UI-first, editorial"
+  },
+  "output_dir": "output",
+  "brand": {
+    "primary": "#665CFF",
+    "secondary": "#101225",
+    "text": "#FFFFFF",
+    "font": "DejaVuSans.ttf"
+  },
+  "slides": [
+    {
+      "slug": "plan-your-day",
+      "eyebrow": "YOUR DAY, CLEARER",
+      "headline": "Plan your day\nin seconds.",
+      "body": "Priorities, time blocks, and habits in one calm view.",
+      "screen": "screens/home.png",
+      "background": "#665CFF",
+      "accent": "#A9A3FF",
+      "layout": "bottom"
+    },
+    {
+      "slug": "protect-focus",
+      "eyebrow": "FOCUS MODE",
+      "headline": "Make space\nfor deep work.",
+      "body": "Turn your next task into a focused session.",
+      "screen": "screens/focus.png",
+      "background": "#101225",
+      "accent": "#39E6C2",
+      "layout": "bottom"
+    }
+  ]
+}
