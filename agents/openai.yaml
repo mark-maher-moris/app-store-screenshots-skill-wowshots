@@ -1,4 +1,4 @@
 interface:
-  display_name: App Store Screenshots
-  short_description: Turn app UI captures into store-ready images
-  default_prompt: Create a conversion-focused set of app-store screenshots from my UI captures, with finished PNG exports and an editable brief.
+  display_name: App Store & Play Screenshots
+  short_description: Campaigns from real app UI
+  default_prompt: Create an App Store or Google Play screenshot campaign from my real app UI captures, with benefit-led copy, store-ready PNG exports, and an editable brief.

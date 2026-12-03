@@ -1,6 +1,6 @@
 ---
 name: app-store-screenshots
-description: Create conversion-focused, finished iOS, Android, iPad, and Mac app-store screenshot campaigns from real product UI. Use for App Store or Google Play screenshot design, mobile app launch assets, localization, or app screenshot generation; not for implementing in-app UI.
+description: Create benefit-led App Store and Google Play screenshots from real iOS, Android, iPad, or Mac app UI. Use for app store screenshot design, screenshot campaigns, store listing images, localization, and mobile app launch assets; export store-ready PNGs and an editable brief. Not for implementing in-app UI.
 metadata:
   short-description: Generate app-store screenshot images
 ---

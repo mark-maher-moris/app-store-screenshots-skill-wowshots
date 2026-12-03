@@ -1,6 +1,8 @@
-# App Store Screenshots Skill - WowShots
+# App Store & Google Play Screenshot Skill — WowShots
 
-Turn real app screens into a clear, compelling store listing. This open-source skill helps an AI coding agent plan the story, write benefit-led copy, and produce screenshot sets for the App Store or Google Play. A local Python renderer provides repeatable PNG exports from an editable JSON brief.
+[![skills.sh installs](https://skills.sh/b/mark-maher-moris/app-store-screenshots-skill-wowshots)](https://skills.sh/mark-maher-moris/app-store-screenshots-skill-wowshots)
+
+WowShots is an open-source AI agent skill for creating App Store and Google Play screenshot campaigns from real iOS, Android, iPad, and Mac app UI. It helps developers plan a benefit-led screenshot story, write ASO-aware headlines, and export store-ready PNGs with a local Python renderer and editable JSON brief.
 
 Made for mobile developers and founders who need a stronger launch page without losing control of the product story or the source files.
 
@@ -27,14 +29,22 @@ These before-and-after examples show the kind of campaign thinking the skill enc
 
 The skill works best with **real screenshots of your app**. It keeps the UI as the source of truth and builds the message around it. If you have no product captures yet, ask for a clearly labeled concept set rather than presenting invented UI as a shipped feature.
 
-## Install as an agent skill
+## Install the AI agent skill
+
+Install with the [skills CLI](https://www.skills.sh/docs/cli):
+
+```bash
+npx skills add mark-maher-moris/app-store-screenshots-skill-wowshots
+```
+
+The CLI lets you choose a supported coding agent and install scope. For manual Codex installation, use the instructions below.
 
 ### Codex
 
 Clone this repository into your personal skills directory, then refresh your skills or restart Codex:
 
 ```bash
-git clone https://github.com/mark-maher-moris/app-store-screenshots-skill.git ~/.codex/skills/app-store-screenshots
+git clone https://github.com/mark-maher-moris/app-store-screenshots-skill-wowshots.git ~/.codex/skills/app-store-screenshots
 ```
 
 In your app project, ask Codex:
@@ -46,7 +56,7 @@ Use the real captures in ./screens and focus on these benefits: [your benefits].
 
 ### Other coding agents
 
-Place `SKILL.md` together with `scripts/`, `references/`, and `templates/` in a skills location your agent can read. Point the agent to `SKILL.md` and provide your store link or app project, target devices, current UI captures, and the benefits you want customers to understand.
+The skills CLI supports multiple coding agents. If installing manually, place `SKILL.md` together with `scripts/`, `references/`, and `templates/` in a skills location your agent can read. Point the agent to `SKILL.md` and provide your store link or app project, target devices, current UI captures, and the benefits you want customers to understand.
 
 ## Render locally
 
