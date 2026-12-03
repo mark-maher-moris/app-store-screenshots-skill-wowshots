@@ -1,6 +1,6 @@
 # App Store & Google Play Screenshot Skill — WowShots
 
-[![skills.sh installs](https://skills.sh/b/mark-maher-moris/app-store-screenshots-skill-wowshots)](https://skills.sh/mark-maher-moris/app-store-screenshots-skill-wowshots)
+[![Install via skills CLI](https://img.shields.io/badge/skills.sh-install%20via%20CLI-0A7F5A?logo=vercel&logoColor=white)](https://www.skills.sh/docs/cli)
 
 WowShots is an open-source AI agent skill for creating App Store and Google Play screenshot campaigns from real iOS, Android, iPad, and Mac app UI. It helps developers plan a benefit-led screenshot story, write ASO-aware headlines, and export store-ready PNGs with a local Python renderer and editable JSON brief.
 
