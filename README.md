@@ -1,4 +1,4 @@
-# App Store & Google Play Screenshot Skill — WowShots
+# App Store Screenshots Generator Skill — WowShots
 
 [![Install via skills CLI](https://img.shields.io/badge/skills.sh-install%20via%20CLI-0A7F5A?logo=vercel&logoColor=white)](https://www.skills.sh/docs/cli)
 
